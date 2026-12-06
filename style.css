@@ -29,3 +29,43 @@ body {
     padding: 8px;
     width: 90%;
   }
+
+  #mensagem {
+    font-size: 15px;
+    color: #555;
+  }
+
+  .dica {
+    font-size: 14px;
+    color: #666;
+  }
+
+  @media (max-width: 480px) {
+    body {
+      height: auto;
+      min-height: 100vh;
+      padding: 16px;
+    }
+
+    #jogo {
+      max-width: 100%;
+      width: 100%;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    #pergunta {
+      font-size: 20px;
+    }
+
+    button {
+      width: 100%;
+      margin: 6px 0;
+      box-sizing: border-box;
+    }
+
+    input {
+      width: 100%;
+      box-sizing: border-box;
+    }
+  }

@@ -2,13 +2,24 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jogo do Guru Inteligente</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div id="jogo">
     <h2 id="pergunta">Pense em algo... Pronto?</h2>
-    <button onclick="iniciar()">Sim, vamos!</button>
+    <div id="botoes">
+      <button onclick="iniciar()">Sim, vamos!</button>
+    </div>
+    <div id="aprendizado" hidden>
+      <p id="texto-aprendizado"></p>
+      <input id="novo-personagem" type="text" placeholder="Em quem você pensou?">
+      <input id="nova-pergunta" type="text" placeholder="Qual pergunta diferencia os dois?">
+      <p class="dica">Dica: a pergunta deve ter resposta "Sim" para o seu personagem.</p>
+      <button onclick="aprender()">Ensinar o Guru</button>
+    </div>
+    <p id="mensagem"></p>
   </div>
 
   <script src="script.js"></script>
